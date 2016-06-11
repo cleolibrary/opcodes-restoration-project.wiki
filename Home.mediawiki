@@ -1,0 +1,261 @@
+The '''[http://www.gtamodding.com/wiki/Opcodes_Restoration_Project Opcodes Restoration Project]''' is a plugin for CLEO v2.0.0.4 and above for GTA III and Vice City that aims to restore functionality to many unsupported opcodes.
+
+=== GTA III ===
+
+{|
+!Opcode !!Command name
+|-
+|[http://www.gtamodding.com/wiki/0116 0116] ||IS_PLAYER_STILL_ALIVE
+|-
+|[http://www.gtamodding.com/wiki/02BD 02BD] ||SET_FBI_REQUIRED
+|-
+|[http://www.gtamodding.com/wiki/02BE 02BE] ||SET_ARMY_REQUIRED
+|-
+|[http://www.gtamodding.com/wiki/050F 050F] ||GET_MAX_WANTED_LEVEL
+|-
+|0511 ||PRINT_HELP_WITH_NUMBER
+|-
+|[http://www.gtamodding.com/wiki/0546 0546] ||IS_PLAYER_TOUCHING_VEHICLE
+|-
+|0547 ||IS_CHAR_TOUCHING_VEHICLE
+|}
+
+=== Vice City ===
+
+{|
+!Opcode !!Command name
+|-
+|[http://www.gtamodding.com/wiki/00A2 00A2] ||IS_CHAR_STILL_ALIVE
+|-
+|[http://www.gtamodding.com/wiki/00AC 00AC] ||IS_CAR_STILL_ALIVE
+|-
+|[http://www.gtamodding.com/wiki/00C5 00C5] ||RETURN_TRUE
+|-
+|[http://www.gtamodding.com/wiki/00C6 00C6] ||RETURN_FALSE
+|-
+|[http://www.gtamodding.com/wiki/00E2 00E2] ||GET_PAD_STATE
+|-
+|[http://www.gtamodding.com/wiki/0113 0113] ||ADD_AMMO_TO_PLAYER
+|-
+|[http://www.gtamodding.com/wiki/0116 0116] ||IS_PLAYER_STILL_ALIVE
+|-
+|[http://www.gtamodding.com/wiki/0130 0130] ||HAS_PLAYER_BEEN_ARRESTED
+|-
+|[http://www.gtamodding.com/wiki/0135 0135] ||CHANGE_CAR_LOCK
+|-
+|[http://www.gtamodding.com/wiki/0136 0136] ||SHAKE_CAM_WITH_POINT
+|-
+|013B ||IS_CAR_DEAD_IN_AREA_2D
+|-
+|013C ||IS_CAR_DEAD_IN_AREA_3D
+|-
+|0155 ||SET_CAR_DENSITY
+|-
+|0156 ||SET_PED_DENSITY
+|-
+|[http://www.gtamodding.com/wiki/015E 015E] ||IS_CAR_IN_AIR
+|-
+|[http://www.gtamodding.com/wiki/0163 0163] ||ADD_BLIP_FOR_OBJECT_OLD
+|-
+|[http://www.gtamodding.com/wiki/0178 0178] ||IS_PLAYER_TOUCHING_OBJECT
+|-
+|[http://www.gtamodding.com/wiki/0179 0179] ||IS_CHAR_TOUCHING_OBJECT
+|-
+|[http://www.gtamodding.com/wiki/017B 017B] ||SET_CHAR_AMMO
+|-
+|[http://www.gtamodding.com/wiki/01C6 01C6] ||DONT_REMOVE_CAR
+|-
+|0218 ||PRINT_WITH_NUMBER_BIG_Q
+|-
+|[http://www.gtamodding.com/wiki/021D 021D] ||SET_FREE_BOMBS
+|-
+|[http://www.gtamodding.com/wiki/021F 021F] ||SET_ALL_TAXI_LIGHTS
+|-
+|[http://www.gtamodding.com/wiki/0220 0220] ||IS_CAR_ARMED_WITH_ANY_BOMB
+|-
+|[http://www.gtamodding.com/wiki/0228 0228] ||IS_CAR_ARMED_WITH_BOMB
+|-
+|[http://www.gtamodding.com/wiki/023A 023A] ||IS_PLAYER_TOUCHING_OBJECT_ON_FOOT
+|-
+|[http://www.gtamodding.com/wiki/023B 023B] ||IS_CHAR_TOUCHING_OBJECT_ON_FOOT
+|-
+|[http://www.gtamodding.com/wiki/0242 0242] ||ARM_CAR_WITH_BOMB
+|-
+|[http://www.gtamodding.com/wiki/024B 024B] ||SET_REPEATED_PHONE_MESSAGE
+|-
+|[http://www.gtamodding.com/wiki/024C 024C] ||SET_PHONE_MESSAGE
+|-
+|[http://www.gtamodding.com/wiki/024D 024D] ||HAS_PHONE_DISPLAYED_MESSAGE
+|-
+|[http://www.gtamodding.com/wiki/0255 0255] ||RESTART_CRITICAL_MISSION
+|-
+|[http://www.gtamodding.com/wiki/0295 0295] ||IS_TAXI
+|-
+|[http://www.gtamodding.com/wiki/0299 0299] ||ACTIVATE_GARAGE
+|-
+|[http://www.gtamodding.com/wiki/029C 029C] ||IS_BOAT
+|-
+|[http://www.gtamodding.com/wiki/02A0 02A0] ||IS_CHAR_STOPPED
+|-
+|[http://www.gtamodding.com/wiki/02A4 02A4] ||ADD_SPRITE_BLIP_FOR_CAR
+|-
+|[http://www.gtamodding.com/wiki/02A5 02A5] ||ADD_SPRITE_BLIP_FOR_CHAR
+|-
+|[http://www.gtamodding.com/wiki/02A6 02A6] ||ADD_SPRITE_BLIP_FOR_OBJECT
+|-
+|[http://www.gtamodding.com/wiki/02B9 02B9] ||DEACTIVATE_GARAGE
+|-
+|[http://www.gtamodding.com/wiki/02BC 02BC] ||SET_SWAT_REQUIRED
+|-
+|[http://www.gtamodding.com/wiki/02BD 02BD] ||SET_FBI_REQUIRED
+|-
+|[http://www.gtamodding.com/wiki/02BE 02BE] ||SET_ARMY_REQUIRED
+|-
+|[http://www.gtamodding.com/wiki/02D6 02D6] ||IS_CHAR_SHOOTING_IN_AREA
+|-
+|[http://www.gtamodding.com/wiki/02EE 02EE] ||IS_PROJECTILE_IN_AREA
+|-
+|[http://www.gtamodding.com/wiki/02EF 02EF] ||DESTROY_PROJECTILES_IN_AREA
+|-
+|[http://www.gtamodding.com/wiki/02F0 02F0] ||DROP_MINE
+|-
+|[http://www.gtamodding.com/wiki/02F1 02F1] ||DROP_NAUTICAL_MINE
+|-
+|02FC ||PRINT_WITH_2_NUMBERS
+|-
+|0300 ||PRINT_WITH_3_NUMBERS_NOW
+|-
+|0303 ||PRINT_WITH_4_NUMBERS_NOW
+|-
+|0305 ||PRINT_WITH_5_NUMBERS
+|-
+|0306 ||PRINT_WITH_5_NUMBERS_NOW
+|-
+|0309 ||PRINT_WITH_6_NUMBERS_NOW
+|-
+|031B ||IS_FIRST_CAR_COLOUR
+|-
+|031C ||IS_SECOND_CAR_COLOUR
+|-
+|[http://www.gtamodding.com/wiki/032D 032D] ||SET_CAR_BLOCK_CAR
+|-
+|[http://www.gtamodding.com/wiki/0346 0346] ||SET_TEXT_BACKGROUND_COLOUR
+|-
+|0351 ||IS_NASTY_GAME
+|-
+|0356 ||IS_EXPLOSION_IN_AREA
+|-
+|0357 ||IS_EXPLOSION_IN_ZONE
+|-
+|[http://www.gtamodding.com/wiki/0367 0367] ||START_KILL_FRENZY_HEADSHOT
+|-
+|[http://www.gtamodding.com/wiki/036E 036E] ||PRINT_WITH_3_NUMBERS_BIG
+|-
+|[http://www.gtamodding.com/wiki/036F 036F] ||PRINT_WITH_4_NUMBERS_BIG
+|-
+|[http://www.gtamodding.com/wiki/0370 0370] ||PRINT_WITH_5_NUMBERS_BIG
+|-
+|[http://www.gtamodding.com/wiki/0371 0371] ||PRINT_WITH_6_NUMBERS_BIG
+|-
+|[http://www.gtamodding.com/wiki/0378 0378] ||SET_2_REPEATED_PHONE_MESSAGES
+|-
+|[http://www.gtamodding.com/wiki/0379 0379] ||SET_2_PHONE_MESSAGES
+|-
+|[http://www.gtamodding.com/wiki/037A 037A] ||SET_3_REPEATED_PHONE_MESSAGES
+|-
+|[http://www.gtamodding.com/wiki/037B 037B] ||SET_3_PHONE_MESSAGES
+|-
+|[http://www.gtamodding.com/wiki/037C 037C] ||SET_4_REPEATED_PHONE_MESSAGES
+|-
+|[http://www.gtamodding.com/wiki/037D 037D] ||SET_4_PHONE_MESSAGES
+|-
+|037F ||GIVE_PLAYER_DETONATOR
+|-
+|0386 ||SET_5_REPEATED_PHONE_MESSAGES
+|-
+|0387 ||SET_5_PHONE_MESSAGES
+|-
+|0388 ||SET_6_REPEATED_PHONE_MESSAGES
+|-
+|0389 ||SET_6_PHONE_MESSAGES
+|-
+|0393 ||SET_CHAR_ANIM_SPEED
+|-
+|[http://www.gtamodding.com/wiki/03A0 03A0] ||IS_CRANE_LIFTING_CAR
+|-
+|03A5 ||CHANGE_GARAGE_TYPE_WITH_CAR_MODEL
+|-
+|[http://www.gtamodding.com/wiki/03C2 03C2] ||IS_PHONE_DISPLAYING_MESSAGE
+|-
+|03C6 ||IS_COLLISION_IN_MEMORY
+|-
+|[http://www.gtamodding.com/wiki/03C9 03C9] ||IS_CAR_VISIBLY_DAMAGED
+|-
+|03DB ||ADD_BLIP_FOR_PICKUP_OLD
+|-
+|03DD ||ADD_SPRITE_BLIP_FOR_PICKUP
+|-
+|03E9 ||IS_CHAR_IN_CONTROL
+|-
+|[http://www.gtamodding.com/wiki/03EC 03EC] ||HAS_MILITARY_CRANE_COLLECTED_ALL_CARS
+|-
+|0410 ||SET_GANG_PED_MODEL_PREFERENCE
+|-
+|[http://www.gtamodding.com/wiki/0413 0413] ||SET_GET_OUT_OF_JAIL_FREE
+|-
+|[http://www.gtamodding.com/wiki/041B 041B] ||REGISTER_KILL_FRENZY_PASSED
+|-
+|[http://www.gtamodding.com/wiki/041C 041C] ||SET_CHAR_SAY
+|-
+|[http://www.gtamodding.com/wiki/041F 041F] ||OVERRIDE_HOSPITAL_LEVEL
+|-
+|[http://www.gtamodding.com/wiki/0420 0420] ||OVERRIDE_POLICE_STATION_LEVEL
+|-
+|[http://www.gtamodding.com/wiki/0421 0421] ||FORCE_RAIN
+|-
+|[http://www.gtamodding.com/wiki/0422 0422] ||DOES_GARAGE_CONTAIN_CAR
+|-
+|042A ||IS_THREAT_FOR_PED_TYPE
+|-
+|0432 ||GET_CHAR_IN_CAR_PASSENGER_SEAT
+|-
+|[http://www.gtamodding.com/wiki/0444 0444] ||SET_SCRIPT_FIRE_AUDIO
+|-
+|[http://www.gtamodding.com/wiki/0447 0447] ||IS_PLAYER_LIFTING_A_PHONE
+|-
+|[http://www.gtamodding.com/wiki/047D 047D] ||GET_NUMBER_OF_SEATS_IN_MODEL
+|-
+|[http://www.gtamodding.com/wiki/04A7 04A7] ||IS_CHAR_IN_ANY_BOAT
+|-
+|[http://www.gtamodding.com/wiki/04A9 04A9] ||IS_CHAR_IN_ANY_HELI
+|-
+|[http://www.gtamodding.com/wiki/04AB 04AB] ||IS_CHAR_IN_ANY_PLANE
+|-
+|[http://www.gtamodding.com/wiki/04C8 04C8] ||IS_CHAR_IN_FLYING_VEHICLE
+|-
+|04CC ||ADD_SHORT_RANGE_BLIP_FOR_COORD_OLD
+|-
+|04CD ||ADD_SHORT_RANGE_BLIP_FOR_COORD
+|-
+|[http://www.gtamodding.com/wiki/050F 050F] ||GET_MAX_WANTED_LEVEL
+|-
+|0511 ||PRINT_HELP_WITH_NUMBER
+|-
+|[http://www.gtamodding.com/wiki/0513 0513] ||PRINT_HELP_FOREVER_WITH_NUMBER
+|-
+|052D ||GET_PLAYER_DRUNKENNESS
+|-
+|0530 ||ADD_LOAN_SHARK_VISITS
+|-
+|0532 ||ADD_MOVIE_STUNTS
+|-
+|0535 ||ADD_GARBAGE_PICKUPS
+|-
+|0537 ||SET_TOP_SHOOTING_RANGE_SCORE
+|-
+|0538 ||ADD_SHOOTING_RANGE_RANK
+|-
+|0547 ||IS_CHAR_TOUCHING_VEHICLE
+|-
+|[http://www.gtamodding.com/wiki/056F 056F] ||ADD_SHORT_RANGE_BLIP_FOR_CONTACT_POINT
+|}
