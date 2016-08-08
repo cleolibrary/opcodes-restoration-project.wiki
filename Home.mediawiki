@@ -1,5 +1,15 @@
-The '''[http://www.gtamodding.com/wiki/Opcodes_Restoration_Project Opcodes Restoration Project]''' is a plugin for CLEO v2.0.0.4 and above for GTA III and Vice City that aims to restore functionality to many unsupported opcodes.
+__NOTOC__
+The '''[http://www.gtamodding.com/wiki/Opcodes_Restoration_Project Opcodes Restoration Project]''' is a plugin for CLEO v2.0.0.4 and above for Grand Theft Auto III and Grand Theft Auto: Vice City that aims to restore functionality to many unsupported opcodes.
 
+== Building ==
+Use git to clone the repository and the submodules.
+<pre>
+git clone --recursive https://github.com/cleolibrary/opcodes-restoration-project
+</pre>
+
+Use Microsoft Visual Studio and change the active solution configuration to either <code>III</code> or <code>VC</code>, then build the solution. The plugin will be located in <code>Opcodes\Release\CLEO\CLEO_PLUGINS\</code>.
+
+== Restored opcodes ==
 === GTA III ===
 
 {|
