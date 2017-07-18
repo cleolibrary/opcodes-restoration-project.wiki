@@ -1,5 +1,5 @@
 __NOTOC__
-The '''[http://www.gtamodding.com/wiki/Opcodes_Restoration_Project Opcodes Restoration Project]''' is a plugin for CLEO v2.0.0.4 and above for Grand Theft Auto III and Grand Theft Auto: Vice City that aims to restore functionality to many unsupported opcodes.
+The '''[http://www.gtamodding.com/wiki/Opcodes_Restoration_Project Opcodes Restoration Project]''' is a plugin for CLEO v2.0.0.5 and above for Grand Theft Auto III and Grand Theft Auto: Vice City that aims to restore functionality to many unsupported opcodes.
 
 == Building ==
 Use git to clone the repository and the submodules.
@@ -7,7 +7,7 @@ Use git to clone the repository and the submodules.
 git clone --recursive https://github.com/cleolibrary/opcodes-restoration-project
 </pre>
 
-Use Microsoft Visual Studio and change the active solution configuration to either <code>III</code> or <code>VC</code>, then build the solution. The plugin will be located in <code>Opcodes\Release\CLEO\CLEO_PLUGINS\</code>.
+Run <code>premake5.bat</code> to generate project files for Microsoft Visual Studio 2015. If you use a different version of Visual Studio, open the file with a text editor and change vs2015 to your preferred version. A folder named <code>build</code> is created with the generated project files. Open <code>build\opcodes-restoration-project.sln</code>, change the active solution configuration to <code>Release</code>, then build <code>III.Opcodes</code> or <code>VC.Opcodes</code>. The plugin will be located in <code>bin\CLEO\CLEO_PLUGINS</code>.
 
 == Restored opcodes ==
 === GTA III ===
@@ -67,6 +67,8 @@ Use Microsoft Visual Studio and change the active solution configuration to eith
 |-
 |[http://www.gtamodding.com/wiki/0163 0163] ||ADD_BLIP_FOR_OBJECT_OLD
 |-
+|016F ||DRAW_SHADOW
+|-
 |[http://www.gtamodding.com/wiki/0178 0178] ||IS_PLAYER_TOUCHING_OBJECT
 |-
 |[http://www.gtamodding.com/wiki/0179 0179] ||IS_CHAR_TOUCHING_OBJECT
@@ -75,7 +77,11 @@ Use Microsoft Visual Studio and change the active solution configuration to eith
 |-
 |[http://www.gtamodding.com/wiki/01C6 01C6] ||DONT_REMOVE_CAR
 |-
-|0218 ||PRINT_WITH_NUMBER_BIG_Q
+|[http://www.gtamodding.com/wiki/01EE 01EE] ||ACTIVATE_CRANE
+|-
+|[http://www.gtamodding.com/wiki/01EF 01EF] ||DEACTIVATE_CRANE
+|-
+|[http://www.gtamodding.com/wiki/0218 0218] ||PRINT_WITH_NUMBER_BIG_Q
 |-
 |[http://www.gtamodding.com/wiki/021D 021D] ||SET_FREE_BOMBS
 |-
@@ -89,6 +95,12 @@ Use Microsoft Visual Studio and change the active solution configuration to eith
 |-
 |[http://www.gtamodding.com/wiki/023B 023B] ||IS_CHAR_TOUCHING_OBJECT_ON_FOOT
 |-
+|023E ||FLASH_CAR
+|-
+|023F ||FLASH_CHAR
+|-
+|0240 ||FLASH_OBJECT
+|-
 |[http://www.gtamodding.com/wiki/0242 0242] ||ARM_CAR_WITH_BOMB
 |-
 |[http://www.gtamodding.com/wiki/024B 024B] ||SET_REPEATED_PHONE_MESSAGE
@@ -97,15 +109,27 @@ Use Microsoft Visual Studio and change the active solution configuration to eith
 |-
 |[http://www.gtamodding.com/wiki/024D 024D] ||HAS_PHONE_DISPLAYED_MESSAGE
 |-
+|0250 ||DRAW_LIGHT
+|-
+|[http://www.gtamodding.com/wiki/0251 0251] ||STORE_WEATHER
+|-
+|[http://www.gtamodding.com/wiki/0252 0252] ||RESTORE_WEATHER
+|-
 |[http://www.gtamodding.com/wiki/0255 0255] ||RESTART_CRITICAL_MISSION
 |-
 |[http://www.gtamodding.com/wiki/0295 0295] ||IS_TAXI
 |-
 |[http://www.gtamodding.com/wiki/0299 0299] ||ACTIVATE_GARAGE
 |-
+|029A ||SWITCH_TAXI_TIMER
+|-
 |[http://www.gtamodding.com/wiki/029C 029C] ||IS_BOAT
 |-
 |[http://www.gtamodding.com/wiki/02A0 02A0] ||IS_CHAR_STOPPED
+|-
+|02A1 ||MESSAGE_WAIT
+|-
+|02A2 ||ADD_PARTICLE_EFFECT
 |-
 |[http://www.gtamodding.com/wiki/02A4 02A4] ||ADD_SPRITE_BLIP_FOR_CAR
 |-
@@ -121,7 +145,27 @@ Use Microsoft Visual Studio and change the active solution configuration to eith
 |-
 |[http://www.gtamodding.com/wiki/02BE 02BE] ||SET_ARMY_REQUIRED
 |-
+|[http://www.gtamodding.com/wiki/02C3 02C3] ||START_PACMAN_RACE
+|-
+|[http://www.gtamodding.com/wiki/02C5 02C5] ||GET_NUMBER_OF_POWER_PILLS_EATEN
+|-
+|[http://www.gtamodding.com/wiki/02C6 02C6] ||CLEAR_PACMAN
+|-
+|[http://www.gtamodding.com/wiki/02C7 02C7] ||START_PACMAN_SCRAMBLE
+|-
+|[http://www.gtamodding.com/wiki/02C8 02C8] ||GET_NUMBER_OF_POWER_PILLS_CARRIED
+|-
+|[http://www.gtamodding.com/wiki/02C9 02C9] ||CLEAR_NUMBER_OF_POWER_PILLS_CARRIED
+|-
+|02CD ||GOSUB_FILE
+|-
+|02D2 ||SET_COMEDY_CONTROLS
+|-
 |[http://www.gtamodding.com/wiki/02D6 02D6] ||IS_CHAR_SHOOTING_IN_AREA
+|-
+|[http://www.gtamodding.com/wiki/02D9 02D9] ||CLEAR_NUMBER_OF_POWER_PILLS_EATEN
+|-
+|[http://www.gtamodding.com/wiki/02DA 02DA] ||ADD_POWER_PILL
 |-
 |[http://www.gtamodding.com/wiki/02EE 02EE] ||IS_PROJECTILE_IN_AREA
 |-
@@ -130,6 +174,8 @@ Use Microsoft Visual Studio and change the active solution configuration to eith
 |[http://www.gtamodding.com/wiki/02F0 02F0] ||DROP_MINE
 |-
 |[http://www.gtamodding.com/wiki/02F1 02F1] ||DROP_NAUTICAL_MINE
+|-
+|[http://www.gtamodding.com/wiki/02FB 02FB] ||ACTIVATE_CRUSHER_CRANE
 |-
 |02FC ||PRINT_WITH_2_NUMBERS
 |-
@@ -143,13 +189,19 @@ Use Microsoft Visual Studio and change the active solution configuration to eith
 |-
 |0309 ||PRINT_WITH_6_NUMBERS_NOW
 |-
-|031B ||IS_FIRST_CAR_COLOUR
+|[http://www.gtamodding.com/wiki/031B 031B] ||IS_FIRST_CAR_COLOUR
 |-
-|031C ||IS_SECOND_CAR_COLOUR
+|[http://www.gtamodding.com/wiki/031C 031C] ||IS_SECOND_CAR_COLOUR
 |-
 |[http://www.gtamodding.com/wiki/032D 032D] ||SET_CAR_BLOCK_CAR
 |-
+|0338 ||SET_CAR_VISIBLE
+|-
+|[http://www.gtamodding.com/wiki/0344 0344] ||SET_TEXT_CENTRE_SIZE
+|-
 |[http://www.gtamodding.com/wiki/0346 0346] ||SET_TEXT_BACKGROUND_COLOUR
+|-
+|[http://www.gtamodding.com/wiki/0349 0349] ||SET_TEXT_FONT
 |-
 |0351 ||IS_NASTY_GAME
 |-
@@ -158,6 +210,8 @@ Use Microsoft Visual Studio and change the active solution configuration to eith
 |0357 ||IS_EXPLOSION_IN_ZONE
 |-
 |[http://www.gtamodding.com/wiki/0367 0367] ||START_KILL_FRENZY_HEADSHOT
+|-
+|[http://www.gtamodding.com/wiki/0368 0368] ||ACTIVATE_MILITARY_CRANE
 |-
 |[http://www.gtamodding.com/wiki/036E 036E] ||PRINT_WITH_3_NUMBERS_BIG
 |-
@@ -179,7 +233,7 @@ Use Microsoft Visual Studio and change the active solution configuration to eith
 |-
 |[http://www.gtamodding.com/wiki/037D 037D] ||SET_4_PHONE_MESSAGES
 |-
-|037F ||GIVE_PLAYER_DETONATOR
+|[http://www.gtamodding.com/wiki/037F 037F] ||GIVE_PLAYER_DETONATOR
 |-
 |0386 ||SET_5_REPEATED_PHONE_MESSAGES
 |-
@@ -189,7 +243,7 @@ Use Microsoft Visual Studio and change the active solution configuration to eith
 |-
 |0389 ||SET_6_PHONE_MESSAGES
 |-
-|0393 ||SET_CHAR_ANIM_SPEED
+|[http://www.gtamodding.com/wiki/0393 0393] ||SET_CHAR_ANIM_SPEED
 |-
 |[http://www.gtamodding.com/wiki/03A0 03A0] ||IS_CRANE_LIFTING_CAR
 |-
@@ -201,17 +255,25 @@ Use Microsoft Visual Studio and change the active solution configuration to eith
 |-
 |[http://www.gtamodding.com/wiki/03C9 03C9] ||IS_CAR_VISIBLY_DAMAGED
 |-
-|03DB ||ADD_BLIP_FOR_PICKUP_OLD
+|[http://www.gtamodding.com/wiki/03DB 03DB] ||ADD_BLIP_FOR_PICKUP_OLD
 |-
-|03DD ||ADD_SPRITE_BLIP_FOR_PICKUP
+|[http://www.gtamodding.com/wiki/03DD 03DD] ||ADD_SPRITE_BLIP_FOR_PICKUP
 |-
 |03E9 ||IS_CHAR_IN_CONTROL
 |-
 |[http://www.gtamodding.com/wiki/03EC 03EC] ||HAS_MILITARY_CRANE_COLLECTED_ALL_CARS
 |-
+|03FB ||SET_CAR_STAYS_IN_CURRENT_LEVEL
+|-
+|03FC ||SET_CHAR_STAYS_IN_CURRENT_LEVEL
+|-
 |0410 ||SET_GANG_PED_MODEL_PREFERENCE
 |-
 |[http://www.gtamodding.com/wiki/0413 0413] ||SET_GET_OUT_OF_JAIL_FREE
+|-
+|[http://www.gtamodding.com/wiki/0415 0415] ||IS_CAR_DOOR_CLOSED
+|-
+|041A ||GET_AMMO_IN_CHAR_WEAPON
 |-
 |[http://www.gtamodding.com/wiki/041B 041B] ||REGISTER_KILL_FRENZY_PASSED
 |-
@@ -229,11 +291,27 @@ Use Microsoft Visual Studio and change the active solution configuration to eith
 |-
 |0432 ||GET_CHAR_IN_CAR_PASSENGER_SEAT
 |-
+|0438 ||SET_CHAR_IGNORE_LEVEL_TRANSITIONS
+|-
 |[http://www.gtamodding.com/wiki/0444 0444] ||SET_SCRIPT_FIRE_AUDIO
 |-
 |[http://www.gtamodding.com/wiki/0447 0447] ||IS_PLAYER_LIFTING_A_PHONE
 |-
+|044E ||SET_CAR_IGNORE_LEVEL_TRANSITIONS
+|-
+|044F ||MAKE_CRAIGS_CAR_A_BIT_STRONGER
+|-
+|0452 ||ENABLE_PLAYER_CONTROL_CAMERA
+|-
+|[http://www.gtamodding.com/wiki/047B 047B] ||LOCATE_SNIPER_BULLET_2D
+|-
+|[http://www.gtamodding.com/wiki/047C 047C] ||LOCATE_SNIPER_BULLET_3D
+|-
 |[http://www.gtamodding.com/wiki/047D 047D] ||GET_NUMBER_OF_SEATS_IN_MODEL
+|-
+|[http://www.gtamodding.com/wiki/0491 0491] ||HAS_CHAR_GOT_WEAPON
+|-
+|[http://www.gtamodding.com/wiki/04A0 04A0] ||GET_OBJECT_DISTANCE_ALONG_PATH
 |-
 |[http://www.gtamodding.com/wiki/04A7 04A7] ||IS_CHAR_IN_ANY_BOAT
 |-
@@ -247,11 +325,19 @@ Use Microsoft Visual Studio and change the active solution configuration to eith
 |-
 |04CD ||ADD_SHORT_RANGE_BLIP_FOR_COORD
 |-
+|04D4 ||GET_NTH_CLOSEST_CHAR_NODE
+|-
+|0505 ||GET_NEAREST_TYRE_TO_POINT
+|-
 |[http://www.gtamodding.com/wiki/050F 050F] ||GET_MAX_WANTED_LEVEL
 |-
 |0511 ||PRINT_HELP_WITH_NUMBER
 |-
 |[http://www.gtamodding.com/wiki/0513 0513] ||PRINT_HELP_FOREVER_WITH_NUMBER
+|-
+|051F ||DISPLAY_TEXT_WITH_3_NUMBERS
+|-
+|052A ||ADD_MONEY_SPENT_ON_AUTO_PAINTING
 |-
 |052D ||GET_PLAYER_DRUNKENNESS
 |-
@@ -268,4 +354,10 @@ Use Microsoft Visual Studio and change the active solution configuration to eith
 |0547 ||IS_CHAR_TOUCHING_VEHICLE
 |-
 |[http://www.gtamodding.com/wiki/056F 056F] ||ADD_SHORT_RANGE_BLIP_FOR_CONTACT_POINT
+|-
+|0577 ||SET_FADE_AND_JUMPCUT_AFTER_RC_EXPLOSION
+|-
+|[http://www.gtamodding.com/wiki/059D 059D] ||SHUFFLE_CARD_DECKS
+|-
+|[http://www.gtamodding.com/wiki/059E 059E] ||FETCH_NEXT_CARD
 |}
